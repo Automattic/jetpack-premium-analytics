@@ -14,7 +14,7 @@
 		"automattic/jetpack-plans": "^0.16.1",
 		"automattic/jetpack-stats": "^0.26.0-alpha",
 		"automattic/jetpack-status": "^7.1.2",
-		"automattic/jetpack-sync": "^5.7.0",
+		"automattic/jetpack-sync": "^5.7.1-alpha",
 		"automattic/jetpack-wp-build-polyfills": "^0.8.0"
 	},
 	"require-dev": {
