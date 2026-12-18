@@ -9,12 +9,12 @@
 		"automattic/jetpack-announcements": "^0.2.3",
 		"automattic/jetpack-assets": "^5.0.26",
 		"automattic/jetpack-config": "^4.0.1",
-		"automattic/jetpack-connection": "^9.23.2",
+		"automattic/jetpack-connection": "^9.24.0-alpha",
 		"automattic/jetpack-feature-flags": "^0.2.1",
 		"automattic/jetpack-plans": "^0.17.0",
 		"automattic/jetpack-stats": "^0.28.0",
 		"automattic/jetpack-status": "^7.1.4",
-		"automattic/jetpack-sync": "^5.9.2",
+		"automattic/jetpack-sync": "^5.9.3-alpha",
 		"automattic/jetpack-wp-build-polyfills": "^0.8.4"
 	},
 	"require-dev": {
