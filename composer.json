@@ -9,7 +9,7 @@
 		"automattic/jetpack-announcements": "^0.2.5-alpha",
 		"automattic/jetpack-assets": "^5.0.28-alpha",
 		"automattic/jetpack-config": "^4.0.2-alpha",
-		"automattic/jetpack-connection": "^9.24.1-alpha",
+		"automattic/jetpack-connection": "^9.25.0-alpha",
 		"automattic/jetpack-feature-flags": "^0.2.2-alpha",
 		"automattic/jetpack-plans": "^0.17.1-alpha",
 		"automattic/jetpack-stats": "^0.28.1-alpha",
