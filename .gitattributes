@@ -1,2 +1,8 @@
 # Automatically generated rules.
 /.git*	export-ignore
+
+# Package attributes file.
+
+# Keep docs in the mirror repo, but leave them out of its export archives.
+docs/ export-ignore
+

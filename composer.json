@@ -6,7 +6,7 @@
 	"require": {
 		"php": ">=7.4",
 		"automattic/jetpack-admin-ui": "^0.18.4",
-		"automattic/jetpack-announcements": "^0.2.5",
+		"automattic/jetpack-announcements": "^0.2.6-alpha",
 		"automattic/jetpack-assets": "^5.0.28",
 		"automattic/jetpack-config": "^4.0.2",
 		"automattic/jetpack-connection": "^9.25.0",
