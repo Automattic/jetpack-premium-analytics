@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Fixed
+- AI company report: Format the bot count with locale-aware number separators.
+
 ## [0.23.2] - 2026-12-28
 ### Changed
 - Record widget click events through the page hosting the widget, and show the WordPress Design System spinner while the dashboard tabs load. [#56494]
