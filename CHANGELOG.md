@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This is an alpha version! The changes listed here are not final.
 
 ### Fixed
+- Admin menu: Translate the Stats menu label the same way as the classic Stats menu, so French shows "Statistiques" again.
 - AI company report: Format the bot count with locale-aware number separators.
 
 ## [0.23.2] - 2026-12-28
