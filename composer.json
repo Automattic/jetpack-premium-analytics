@@ -14,7 +14,7 @@
 		"automattic/jetpack-plans": "^0.17.2",
 		"automattic/jetpack-stats": "^0.28.2-alpha",
 		"automattic/jetpack-status": "^7.1.5",
-		"automattic/jetpack-sync": "^5.9.4",
+		"automattic/jetpack-sync": "^5.9.5-alpha",
 		"automattic/jetpack-wp-build-polyfills": "^0.8.6"
 	},
 	"require-dev": {
@@ -30,7 +30,7 @@
 	},
 	"extra": {
 		"branch-alias": {
-			"dev-trunk": "0.23.x-dev"
+			"dev-trunk": "0.24.x-dev"
 		},
 		"changelogger": {
 			"link-template": "https://github.com/Automattic/jetpack-premium-analytics/compare/${old}...${new}"
