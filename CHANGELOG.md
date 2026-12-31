@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This is an alpha version! The changes listed here are not final.
 
 ### Added
+- AI tab: Add a "Turn off AI tab" item to the AI tab's options menu.
 - AI tab: Let site admins turn the AI tab off and on in Settings.
 - Show "Tracking off" instead of 0% for emails sent with open and click tracking disabled.
 
