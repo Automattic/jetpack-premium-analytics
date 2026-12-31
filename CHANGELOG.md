@@ -12,6 +12,7 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - AI tab: Add a "Turn off AI tab" item to the AI tab's options menu.
 - AI tab: Let site admins turn the AI tab off and on in Settings.
+- Dashboard: Show a banner with Upgrade and View last 30 days on Traffic when the range starts before the plan's history window.
 - Show "Tracking off" instead of 0% for emails sent with open and click tracking disabled.
 - Widgets: Show a lock with an Upgrade link in Traffic list widgets when the range starts before the plan's history window.
 
