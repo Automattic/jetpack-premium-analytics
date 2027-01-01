@@ -16,6 +16,9 @@ This is an alpha version! The changes listed here are not final.
 - Show "Tracking off" instead of 0% for emails sent with open and click tracking disabled.
 - Widgets: Show a lock with an Upgrade link in Traffic list widgets when the range starts before the plan's history window.
 
+### Changed
+- Update package dependencies.
+
 ### Fixed
 - Admin menu: Translate the Stats menu label the same way as the classic Stats menu, so French shows "Statistiques" again.
 - AI company report: Format the bot count with locale-aware number separators.
